@@ -150,4 +150,3 @@ powershell -ExecutionPolicy Bypass -File scripts/run_esp_emu.ps1
 1. 打开 [include/config.h](include/config.h)，核对 `WIFI_SSID` / `WIFI_PASSWORD`、`DOOR_HOST`、`DOOR_USER`、`DOOR_PASS`。
 2. 将 **`EMU_CONSOLE_MODE`** 改为 **`false`** 以启用 Deep Sleep 超低功耗模式（仅按下绿/红键时唤醒联网发指令）。
 3. 使用 `pio run -e esp32-c3 -t upload` 烧录至 ESP32-C3 Pro Mini。
-4. 若将本仓库公开托管，请先脱敏 `include/config.h` 中的 Wi-Fi 与门禁密码。
