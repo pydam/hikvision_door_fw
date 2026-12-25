@@ -1,0 +1,22 @@
+# Local private configuration (copy from include/config.example.h)
+include/config.h
+
+# PlatformIO build artifacts & caches
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Local emulator / temporary caches
+tools/esp-emu-wasm/
+*.log
+*.tmp
+
+# VSCode auto-generated files
+.vscode/c_cpp_properties.json
+.vscode/extensions.json
+.vscode/launch.json
+.vscode/browse.vc.db*
+
+# OS metadata
+.DS_Store
+Thumbs.db
